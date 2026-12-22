@@ -1,0 +1,9 @@
+# Unity YAML merge çakışmalarını azalt
+*.unity merge=unityyamlmerge
+*.prefab merge=unityyamlmerge
+*.asset merge=unityyamlmerge
+
+# Satır sonu
+*.cs text eol=lf
+*.unity text eol=lf
+*.prefab text eol=lf
